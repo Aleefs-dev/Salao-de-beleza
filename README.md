@@ -1,4 +1,4 @@
-# Site para Salão de Beleza 💇‍♀️
+# Site para Salão de Beleza
 
 Projeto de desenvolvimento web da faculdade, com o objetivo de desenvolver um site para um salão de beleza, apresentando seus serviços e proporcionando uma experiência de 
 navegação simples, intuitiva e agradável aos usuários.
