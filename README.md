@@ -14,4 +14,4 @@ navegação simples, intuitiva e agradável aos usuários.
 - CSS
 - JavaScript
 
-- LINK DO SITE:https://aleefs-dev.github.io/Site-SalaoDeBeleza/
+- LINK DO SITE:https://salao-de-beleza-blond-psi.vercel.app/
