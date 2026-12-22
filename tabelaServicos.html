@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Tabela de Serviços</title>
+</head>
+
+<body>
+    <a href="index_integrado.html" class="btn-voltar" target="_self">
+        <i class="fa-solid fa-arrow-left"></i> Voltar
+    </a>
+
+    <section id="tabela-servicos">
+        <h1>Tabela de Serviços</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Serviço</th>
+                    <th>Duração Mínima</th>
+                    <th>Preço</th>
+                    <th>Agendamento</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Corte Feminino</td>
+                    <td>1h</td>
+                    <td>R$ 60</td>
+                    <td>
+                        <a href="#" target="_blank" class="btn-agendar-tabela">
+                            Agendar
+                        </a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Escova</td>
+                    <td>40 min</td>
+                    <td>R$ 45</td>
+                    <td>
+                        <a href="#" target="_blank" class="btn-agendar-tabela">
+                            Agendar
+                        </a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Manicure</td>
+                    <td>50 min</td>
+                    <td>R$ 35</td>
+                    <td>
+                        <a href="#" target="_blank" class="btn-agendar-tabela">
+                            Agendar
+                        </a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Maquiagem</td>
+                    <td>1h</td>
+                    <td>R$ 120</td>
+                    <td>
+                        <a href="#" target="_blank" class="btn-agendar-tabela">
+                            Agendar
+                        </a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Sobrancelha</td>
+                    <td>30 min</td>
+                    <td>R$ 25</td>
+                    <td>
+                        <a href="#" target="_blank" class="btn-agendar-tabela">
+                            Agendar
+                        </a>
+                    </td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
